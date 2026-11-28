@@ -1,36 +1,12 @@
 {
   "shows": {
-    "AMBH|123186|20261128|SEMI RECLINER": {
-      "venue": "AMB Cinemas: Gachibowli",
-      "time": "04:40 PM",
-      "date": "20261128",
-      "cat": "SEMI RECLINER",
-      "price": "350.00",
-      "status": "1"
-    },
     "PRHN|259525|20261128|GOLD": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "11:30 PM",
       "date": "20261128",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "3"
-    },
-    "ALUC|7525|20261128|PLATINUM": {
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "11:00 AM",
-      "date": "20261128",
-      "cat": "PLATINUM",
-      "price": "350.00",
       "status": "2"
-    },
-    "ALUC|7525|20261128|GOLD": {
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "11:00 AM",
-      "date": "20261128",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
     },
     "AMBH|123205|20261129|PLATINUM": {
       "venue": "AMB Cinemas: Gachibowli",
@@ -67,6 +43,22 @@
     "PRHN|259559|20261129|GOLD": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "11:30 PM",
+      "date": "20261129",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "3"
+    },
+    "ALUC|7530|20261129|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:00 AM",
+      "date": "20261129",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "ALUC|7530|20261129|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:00 AM",
       "date": "20261129",
       "cat": "GOLD",
       "price": "295.00",
