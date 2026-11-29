@@ -1,29 +1,12 @@
 {
-  "shows": {
-    "AMBH|123210|20261129|PLATINUM": {
-      "venue": "AMB Cinemas: Gachibowli",
-      "time": "04:00 PM",
-      "date": "20261129",
-      "cat": "PLATINUM",
-      "price": "350.00",
-      "status": "0"
-    },
-    "PVUM|31408|20261129|CLASSIC": {
-      "venue": "PVR: Musarambagh, Hyderabad",
-      "time": "10:50 PM",
-      "date": "20261129",
-      "cat": "CLASSIC",
-      "price": "249.00",
-      "status": "3"
-    }
-  },
+  "shows": {},
   "dates": {
-    "20261128": "AVAILABLE",
-    "20261129": "BOOKABLE",
-    "20261130": "AVAILABLE",
+    "20261130": "BOOKABLE",
     "20261201": "AVAILABLE",
     "20261202": "AVAILABLE",
     "20261203": "NOT_OPEN",
-    "20261204": "NOT_OPEN"
+    "20261204": "NOT_OPEN",
+    "20261205": "NOT_OPEN",
+    "20261206": "NOT_OPEN"
   }
 }
