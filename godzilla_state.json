@@ -1,21 +1,12 @@
 {
-  "shows": {
-    "PRHN|259559|20261129|GOLD": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "11:30 PM",
-      "date": "20261129",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    }
-  },
+  "shows": {},
   "dates": {
-    "20261129": "BOOKABLE",
-    "20261130": "AVAILABLE",
+    "20261130": "BOOKABLE",
     "20261201": "AVAILABLE",
     "20261202": "AVAILABLE",
     "20261203": "NOT_OPEN",
     "20261204": "NOT_OPEN",
-    "20261205": "NOT_OPEN"
+    "20261205": "NOT_OPEN",
+    "20261206": "NOT_OPEN"
   }
 }
