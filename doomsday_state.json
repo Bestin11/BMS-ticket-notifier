@@ -6,7 +6,7 @@
       "date": "20261219",
       "cat": "GOLD + 3D GlassL",
       "price": "400.00",
-      "status": "1"
+      "status": "0"
     },
     "PRHN|259478|20261219| EXECUTIVE + 3D Glass": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -14,7 +14,7 @@
       "date": "20261219",
       "cat": " EXECUTIVE + 3D Glass",
       "price": "325.00",
-      "status": "2"
+      "status": "1"
     },
     "ALUC|7048|20261219|3D PLATINUM": {
       "venue": "ALLU Cinemas: Kokapet",
@@ -54,7 +54,7 @@
       "date": "20261220",
       "cat": "GOLD + 3D GlassL",
       "price": "400.00",
-      "status": "1"
+      "status": "0"
     },
     "PRHN|259479|20261220| EXECUTIVE + 3D Glass": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -62,7 +62,7 @@
       "date": "20261220",
       "cat": " EXECUTIVE + 3D Glass",
       "price": "325.00",
-      "status": "2"
+      "status": "1"
     },
     "ALUC|7049|20261220|3D PLATINUM": {
       "venue": "ALLU Cinemas: Kokapet",
@@ -102,8 +102,8 @@
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
     "20261220": "BOOKABLE",
-    "20261221": "NOT_OPEN",
-    "20261222": "NOT_OPEN",
-    "20261223": "NOT_OPEN"
+    "20261221": "AVAILABLE",
+    "20261222": "AVAILABLE",
+    "20261223": "AVAILABLE"
   }
 }
